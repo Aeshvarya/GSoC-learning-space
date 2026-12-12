@@ -1,0 +1,18 @@
+[project]
+name = "gsoc-learning-space"
+version = "0.1.0"
+description = "Mesa models built while learning Mesa for GSoC"
+requires-python = ">=3.12"
+# Mesa's main branch, not the PyPI release: friction found here is
+# friction on the code that Mesa PRs land on.
+dependencies = [
+  "mesa[rec] @ git+https://github.com/mesa/mesa.git@main",
+  "pandas",
+  "jupyterlab",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = ["ruff", "pytest"]
